@@ -1,0 +1,39 @@
+
+# Virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS and IDE files
+.DS_Store
+.vscode/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Raw datasets
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed datasets and generated features
+data/processed/*
+!data/processed/.gitkeep
+
+# Trained machine learning models
+models/*
+!models/.gitkeep
+*.joblib
+
+# Generated reports
+reports/*
+!reports/.gitkeep
+
+# Log files
+*.log
