@@ -1,16 +1,59 @@
-# SmartCart – Exact execution order
+# SmartCart – Execution Order
 
-Run every command from the repository root (the folder containing README.md).
+Run all commands from the project root directory.
 
-1. Create and activate a Python 3.11 virtual environment.
-2. Install dependencies: `pip install -r requirements.txt`
-3. Download data: `python scripts/download_dataset.py`
-4. Prepare and inspect cleaned data: `python scripts/prepare_data.py`
-5. Build and save recommender: `python -m src.pipeline`
-6. Launch dashboard: `streamlit run app/streamlit_app.py`
-7. In a second terminal, evaluate models: `python scripts/evaluate_models.py`
-8. Refresh the Streamlit Model evaluation page.
-9. Capture genuine screenshots in `screenshots/`.
-10. Review README, add your own project/report details, then push to GitHub.
+1. Create a Python 3.11 virtual environment.
 
-If a command fails, stop at that step and resolve the error before continuing. Do not skip ahead.
+2. Activate the virtual environment.
+
+   ```bash
+   source .venv/bin/activate
+   ```
+
+3. Install dependencies.
+
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+4. Download the dataset.
+
+   ```bash
+   python scripts/download_dataset.py
+   ```
+
+5. Prepare the dataset.
+
+   ```bash
+   python scripts/prepare_data.py
+   ```
+
+6. Build and save the recommendation model.
+
+   ```bash
+   python -m src.pipeline
+   ```
+
+7. Evaluate recommendation models.
+
+   ```bash
+   python scripts/evaluate_models.py
+   ```
+
+8. Launch the Streamlit application.
+
+   ```bash
+   streamlit run app/streamlit_app.py
+   ```
+
+9. Verify all six application sections.
+
+10. Review the README and project screenshots.
+
+11. Commit and push changes to GitHub.
+
+   ```bash
+   git add .
+   git commit -m "Update SmartCart project"
+   git push
+   ```
